@@ -81,11 +81,11 @@ Linux: 32 bit, 64 bitのうち、自分の環境にあったものを選んで�
 
 ### Ardublock をインストールしよう
 
- * ArduBlock の本家は日本語がヘンテコリンなので、 STEM 教育学習センターにて公開されている ArduBlock (日本語翻訳STEM Du修正版) )を使います。 
- * 【ロボット教材開発】 STEM Education Research Center­ ( http://www.stem-edulab.org/htdocs/?page_id=38 ) よりダウンロード
- * ダウンロードした ZIP ファイルを展開
- * できたArduBlock フォルダの中の「tools」フォルダを ArduinoIDE のスケッチを保存するフォルダ(標準では「Users/ユーザー名/Documents/Arduino」)に移動します。
- * Arduino フォルダの中に "tools/ArduBlockTool/tool/arduBlock-all.jar" が入っているようになればOK。
+ * ArduBlock の本家はこちらです。　http://sourceforge.net/projects/ardublock/
+ * 今回、日本 Android の会秋葉原支部ロボット部のスペシャルバージョンとして、キッズ向けのかんたん表記のものを作成しました。こちらからダウンロードできます。https://sourceforge.jp/projects/akbone/releases/　→　ArduBlock キッズバージョン　→ ardublock-all.jar
+ * ダウンロードした jar ファイルを、以下のフォルダに配置します。
+ * Arduino のスケッチを保存するフォルダ(Windowsの標準では「Users/ユーザー名/Documents/Arduino」)に移動します。
+ * 更に"tools/ArduBlockTool/tool/" フォルダを作成し、最後のtoolフォルダにダウンロードしたjarファイルを置いてください。
 
 #### 動作確認  
 
