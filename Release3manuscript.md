@@ -30,7 +30,7 @@
  * 楽しく
 始めるには?　この冊子＋付属キット（ちびＡ、通信モジュール、実験キット）で Yes!
 
-[[Thumb(798861363.jpg)]]
+![AKBONE](https://sourceforge.jp/projects/akbone/wiki/Release2manuscript/attach/02.jpg "AKBONE Release 2")
 
 
 [[PageBreak]]
