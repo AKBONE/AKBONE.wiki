@@ -113,6 +113,7 @@ prolificusa (http://prolificusa.com/pl-2303hx-drivers/ ) にアクセス
 ## Arduino開発環境の設定
 
 Arduinoの開発環境を起動して、自分の持っている機材にあわせて設定します。「ちびA」はArduino Duemilanove (ATmega328版 )と互換なので以下のように設定します。
+
  * 「ツール」-「マイコンボード」
   * Arduino Duemilanove w/ ATmega328 を選びます。
  * 「ツール」-「シリアルポート」
