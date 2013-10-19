@@ -39,7 +39,7 @@
 ![冊子とキットと内容](798861363.jpg "AKBONE Release 2")
 
 
-\PageBreak
+\pagebreak
 
 # 準備しよう!
 ## 機材を揃えよう！
@@ -120,7 +120,7 @@ Arduinoの開発環境を起動して、自分の持っている機材にあわ�
  * 「ツール」-「書き込み装置」
   * [USBISP」または「USBtinyISP」を選びます。
 
-\PageBreak
+\pagebreak
 
 # 実験しよう！
 ## 最初の実験「光の流れ」
@@ -179,7 +179,7 @@ Arduino互換機「ちびA」は、「ちっちゃいものくらぶ」が開発
   * D13ポートのLED,電源LED無し。
  * リセットボタン無し。
 
-\PageBreak
+\pagebeak
 
 # 組み立て編
 
@@ -231,7 +231,7 @@ Arduino互換機「ちびA」は、「ちっちゃいものくらぶ」が開発
 ![変換ボードとAKBONE](IMG_20130809_183923.jpg "取り付けは差し込むだけ")
 
 
-\PageBreak
+\pagebreak
 
 # 動かないよ！
 
