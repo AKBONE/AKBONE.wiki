@@ -62,7 +62,7 @@
 ## ソフトをインストールしよう
 ### Arduinoの開発環境をインストールしよう。
 
-[http://arduino.cc Arduinoのページ] から 「Download」を選び、使っているPCにあわせて、以下のようにしてインストール。
+Arduinoのページ ( http://arduino.cc ) から 「Download」を選び、使っているPCにあわせて、以下のようにしてインストール。
 インストールができたら、一旦起動してみます。起動することで、次の作業に必要なフォルダなどができます。
 
 #### Windows
@@ -79,30 +79,30 @@ Mac OS Xを選んでダウンロード。
 Linux: 32 bit, 64 bitのうち、自分の環境にあったものを選んでダウンロード、解凍。
 
 
-### {{{Ardublock}}}をインストールしよう
+### Ardublock をインストールしよう
 
- * {{{ArduBlock}}} の本家は日本語がヘンテコリンなので、 STEM 教育学習センターにて公開されている {{{ArduBlock}}} (日本語翻訳STEM Du修正版) )を使います。 
- * 【ロボット教材開発】 ­ [http://www.stem-edulab.org/htdocs/?page_id=38 STEM Education Research Center] よりダウンロード
+ * ArduBlock の本家は日本語がヘンテコリンなので、 STEM 教育学習センターにて公開されている ArduBlock (日本語翻訳STEM Du修正版) )を使います。 
+ * 【ロボット教材開発】 STEM Education Research Center­ ( http://www.stem-edulab.org/htdocs/?page_id=38 ) よりダウンロード
  * ダウンロードした ZIP ファイルを展開
- * できた{{{ArduBlock}}} フォルダの中の「tools」フォルダを ArduinoIDE のスケッチを保存するフォルダ(標準では「Users/ユーザー名/Documents/Arduino」)に移動します。
- * Arduino フォルダの中に {{{"tools/ArduBlockTool/tool/arduBlock-all.jar"}}}が入っているようになればOK。
+ * できたArduBlock フォルダの中の「tools」フォルダを ArduinoIDE のスケッチを保存するフォルダ(標準では「Users/ユーザー名/Documents/Arduino」)に移動します。
+ * Arduino フォルダの中に "tools/ArduBlockTool/tool/arduBlock-all.jar" が入っているようになればOK。
 
 #### 動作確認  
 
- ArduinoIDE を起動してメニューのツールを開くと {{{ArduBlock}}} が追加されているはずです。
+ ArduinoIDE を起動してメニューのツールを開くと ArduBlock が追加されているはずです。
 
 
 ## シリアル通信モジュールのドライバをインストールしよう　
 
 ### Windows
 
-[http://tiisai.dip.jp/wordpress/wp-content/uploads/pl2303_prolific_gps_allinone_1013.exe ちっちゃいものくらぶのページに収録されているドライバ]
+ちっちゃいものくらぶのページに収録されているドライバ( http://tiisai.dip.jp/wordpress/wp-content/uploads/pl2303_prolific_gps_allinone_1013.exe )
 をダウンロードします。
 WindowsはWindows Updateを行うことでドライバが使えなくなることがあります。その場合、恐れ入りますが「動かないよ！編」を参照してください。
 
 ### Mac
 
-[http://prolificusa.com/pl-2303hx-drivers/ prolificusa] にアクセス
+prolificusa (http://prolificusa.com/pl-2303hx-drivers/ ) にアクセス
 「Mac OS X Universal Binary Driver v1.5.0 (PKG file format)」という部分の
 「Download」をクリックしインストーラをダウンロードします。
 
@@ -190,7 +190,7 @@ Arduino互換機「ちびA」は、「ちっちゃいものくらぶ」が開発
 
 ### 組み立てのやりかた
 
-上の図および、[http://tiisai.dip.jp/?page_id=2109 ちびでぃ～の壱の組み立て方]を参考にしてください。
+上の図および、「ちびでぃ～の壱の組み立て方」( http://tiisai.dip.jp/?page_id=2109 ) を参考にしてください。
 
 #### 「ちびでぃ～の壱の組み立て方]を参考にする場合の注意
 
@@ -207,21 +207,21 @@ Arduino互換機「ちびA」は、「ちっちゃいものくらぶ」が開発
 ## FAQ (よくある質問と答え)
 
  * Q.半田付けの手順を図や写真で教えてほしい。手元の写真もあればうれしい。
-  *A.[https://twitter.com/nanbuwks/status/225618594992631809/photo/1 これは別のキット用ですが参考にしてください。] 
+  *A. これは別のキット用ですが参考にしてください。→ ( https://twitter.com/nanbuwks/status/225618594992631809/photo/1 ) 
  * Q,こて先の種類も多いため、どの種類が扱いやすいの？
   * A.あまり細いのは熱が伝わりにくいのでよろしくないです。ちょっと太めの円錐形か先が平らになっているものがいいでしょう。
  * Q.半田付けした部品の取り外し方法は？
   *A.とりあえずはんだ吸い取り線を使いましょう。ちょっと慣れが必要かな。
  * Q.キット以外に必要な道具の説明　何が必要か？予算はどれくらいか？
-  * [https://sites.google.com/site/akbrobot/etc/forstarter こちらにまとめてます！みてね！]
+  *  こちらにまとめてます！みてね！→( https://sites.google.com/site/akbrobot/etc/forstarter )
 \pagebreak
 
 # より上級者編
 
  * ブレッドボード上でハード試作＋Arduino IDEでソフト作成ソフト開発、動作したら、AVRチップをソケットから抜いて、ターゲット基板に差替えれば、組込みシステムが作れます。
  * Arduino についてより知りたいときは、解説書や実験テキストがたくさんあります。
- * 例として、[http://togetter.com/li/354192 このようなもの]を参照してください。
- * また、日本語版リファレンスは[http://www.musashinodenpa.com/arduino/ref/ こちら]を参照してください。
+ * 例として、このようなもの ( http://togetter.com/li/354192 )を参照してください。
+ * また、日本語版リファレンスはこちら ( http://www.musashinodenpa.com/arduino/ref/ )を参照してください。
   *  一般的なArduinoの解説書を参考にするときには、「ちびA」のピン配置が異なることを覚えておきましょう。
   * 信号名は一緒なのでそれを理解しながら配線。ソフトウェアは同じソフトウェアが使えますが、配線位置の都合などで別の信号に割り振った時はそれに応じてソフトを変更してください。
  * また、ピンの配置を通常のArduinoのものと同じにするための変換ボードを別売りしています。(LIBLOPLUSPI)
